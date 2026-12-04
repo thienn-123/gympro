@@ -1,0 +1,14 @@
+# Dependencies
+**/node_modules/
+
+# Local environment secrets
+.env
+.env.*
+!**/.env.example
+
+# Build output
+GymPro/client/dist/
+
+# Local logs
+*.log
+npm-debug.log*
